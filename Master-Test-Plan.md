@@ -1,9 +1,12 @@
-# Test Scenarios
-* 
+# Test Plan
 
-# Go Live CheckList
+## Test Scenarios
+* 
+## Devices
+* 
+## Go Live CheckList
 ### Before Switch
-- [ ] [Qa sign off on all pages ](https://github.com/quintype/madrid/wiki/All-page-checklist.)
+- [ ] [QA Sign off checklist](https://github.com/quintype/malibu/wiki/QA-Sign-Off-Checklist)
 - [ ] Metype ID and whitelisting
 - [ ] GA/GTM - Verify GA dashboard.(Client should provide the access to GA.) 
 - [ ] Structured data
@@ -27,4 +30,19 @@
 - [ ] https redirection
 - [ ] Quintype validator
 - [ ] Webmaster request submitted
+
+## Automated Tests
+* 
+
+## Vernacular Tests Checklist
+* 
+
+## Release Plan
+* 
+
+## Migration Report
+* 
+
+## Known Issues
+
           
