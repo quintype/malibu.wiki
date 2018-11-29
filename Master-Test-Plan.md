@@ -1,5 +1,5 @@
 ## Test Scenarios
-* [Refer here for Acceptance checklist] (https://github.com/quintype/madrid/wiki/Acceptance-checklist)
+* [Refer here for Acceptance checklist](https://github.com/quintype/madrid/wiki/Acceptance-checklist)
 ## Devices
 * 
 ## Go Live CheckList
