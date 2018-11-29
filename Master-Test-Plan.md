@@ -1,5 +1,3 @@
-# Test Plan
-
 ## Test Scenarios
 * 
 ## Devices
