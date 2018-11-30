@@ -45,6 +45,7 @@
 - [ ] Breaking News 
 - [ ] Translate
 - [ ] Appearance of tag, author, search, and story pages
+- [ ] Scroll bars
 
 ## Release Plan
 * 
