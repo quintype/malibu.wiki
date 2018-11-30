@@ -1,5 +1,6 @@
 ## Test Scenarios
 * [Refer here for Acceptance checklist](https://github.com/quintype/madrid/wiki/Acceptance-checklist)
+* UI Analysis - zeplin designs comparison
 ## Devices
 - [ ] Mac 15, 13 - High Sierra
 - [ ] iPhone 6 - iOS 12.1
