@@ -1,5 +1,5 @@
 ## Test Scenarios
-* [Refer here for Acceptance checklist](https://github.com/quintype/madrid/wiki/Acceptance-checklist)
+* [Refer here for Acceptance checklist](https://github.com/quintype/malibu/wiki/Acceptance-Check-List)
 * UI Analysis - zeplin designs comparison
 ## Devices
 - [ ] Mac 15, 13 - High Sierra
