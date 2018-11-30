@@ -18,7 +18,7 @@
 - [ ] Verify hero default fallback image.
 - [ ] Verify breaking news Variations.
 
-## Madrid specific details.
+## Malibu specific details.
 - [ ] Verify generic design.
 - [ ] Verify header elements.
 - [ ] Verify footer elements.
