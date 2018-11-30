@@ -1,10 +1,11 @@
 ## Test Scenarios
 * [Refer here for Acceptance checklist](https://github.com/quintype/madrid/wiki/Acceptance-checklist)
 ## Devices
-- [ ] Mac 15, 13 
-- [ ] iPhone 6 iOS 
-- [ ] Poco F1 Android 8.1
-- [ ] Windows
+- [ ] Mac 15, 13 - High Sierra
+- [ ] iPhone 6 - iOS 12.1
+- [ ] Poco F1 - Android 8.1
+- [ ] Windows - 10
+
 ## Go Live CheckList
 ### Before Switch
 - [ ] [QA Sign off checklist](https://github.com/quintype/malibu/wiki/QA-Sign-Off-Checklist)
