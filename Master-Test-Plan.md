@@ -1,7 +1,10 @@
 ## Test Scenarios
 * [Refer here for Acceptance checklist](https://github.com/quintype/madrid/wiki/Acceptance-checklist)
 ## Devices
-* 
+- [ ] Mac 15, 13 
+- [ ] iPhone 6 iOS 
+- [ ] Poco F1 Android 8.1
+- [ ] Windows
 ## Go Live CheckList
 ### Before Switch
 - [ ] [QA Sign off checklist](https://github.com/quintype/malibu/wiki/QA-Sign-Off-Checklist)
@@ -32,8 +35,15 @@
 ## Automated Tests
 * 
 
-## Vernacular Tests Checklist
-* 
+## Vernacular Tests Checklist (esp. RTL)
+- [ ] Drop-downs
+- [ ] Search field and icon
+- [ ] Load more button position
+- [ ] Header and Footer 
+- [ ] Story components
+- [ ] Breaking News 
+- [ ] Translate
+- [ ] Appearance of tag, author, search, and story pages
 
 ## Release Plan
 * 
