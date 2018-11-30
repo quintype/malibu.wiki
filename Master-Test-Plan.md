@@ -46,6 +46,8 @@
 - [ ] Translate
 - [ ] Appearance of tag, author, search, and story pages
 - [ ] Scroll bars
+- [ ] Bullets and numbered list
+- [ ] Checkboxes
 
 ## Release Plan
 * 
