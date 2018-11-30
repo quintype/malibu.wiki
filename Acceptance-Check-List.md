@@ -1,6 +1,7 @@
 ## Client specific details. 
 (Based on acceptance criteria)
-
+- [ ] Verify Primary color setting
+- [ ] Verify Secondary color setting
 - [ ] Verify header text color.
 - [ ] Verify header Background Color.
 - [ ] Verify footer text color.
