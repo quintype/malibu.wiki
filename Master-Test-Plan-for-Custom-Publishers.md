@@ -35,7 +35,7 @@
 - [ ] Webmaster request submitted
 
 ## Automated Tests
-* 
+* To be added
 
 ## Vernacular Tests Checklist (esp. RTL)
 - [ ] Drop-downs
@@ -51,10 +51,15 @@
 - [ ] Checkboxes
 
 ## Release Plan
-* 
+* To be arranged at the time of kick-off
+
+## Migration Tests 
+* List out broken links and images
+* Compare count of elements migrated
+* Sampling of stories to ensure complete coverage
+* Note - JS embedded items are not migrated
 
 ## Migration Report
-* 
 
 ## Known Issues
 
