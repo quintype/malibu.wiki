@@ -1,5 +1,4 @@
-## Verify the following items.
-
+## Verify the following items. (Migrated items)
 Stories
 - Type
 - Headline/Title
