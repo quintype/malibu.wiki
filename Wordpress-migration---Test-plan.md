@@ -13,6 +13,9 @@ Stories
 - Sections
 - Status (publish)
 
+### List down and verify all the authors.
+### List down and verify all the sections.
+
 ## Story Count
 (Migration will happen only for published stories. If migration script fails becuase of data error, stories will be listed under open/approved)
 
