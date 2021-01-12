@@ -1,6 +1,6 @@
-| Sno |Integrated Features|Performance score | seo |Accessibility|
-|-----|----|----------------|---------|-------|
-| 1 | GA and GTM |   | |
-| 2 | Gumlet |   | |
-| 3 | OneSignal |  94 |67 |68|
+| Sno |Integrated Feature| Best Practices | SEO | Accessibility | Overall Performance |
+| - | - | - | - | - | - |
+| 1 | GA and GTM | | |
+| 2 | Gumlet | | |
+| 3 | OneSignal | 92 to 92 | 67 to 67 | 69 to 68 | 97 to 94
 | 4 | FCM |   | |
